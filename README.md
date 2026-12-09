@@ -20,7 +20,7 @@ The directory of community plugins for the [ScoutBot.Fun](https://scoutbot.fun) 
 Each entry in `plugins.json`:
 
 ```json
-{ "id": "my-board", "name": "My board", "author": "github-login", "repo": "https://github.com/owner/repo", "version": "0.1.0", "sha256": "<tarball sha256>", "minAppVersion": "0.2.0", "permissions": ["topic:portfolio"] }
+{ "id": "my-board", "name": "My board", "author": "github-login", "repo": "https://github.com/owner/repo", "version": "0.1.0", "tag": "v0.1.0", "sha256": "<tarball sha256>", "minAppVersion": "0.2.0", "permissions": ["topic:portfolio"] }
 ```
 
 ## Removal
