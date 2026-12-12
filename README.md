@@ -23,6 +23,14 @@ Each entry in `plugins.json`:
 { "id": "my-board", "name": "My board", "author": "github-login", "repo": "https://github.com/owner/repo", "version": "0.1.0", "tag": "v0.1.0", "sha256": "<tarball sha256>", "minAppVersion": "0.2.0", "permissions": ["topic:portfolio"] }
 ```
 
+### Translations
+
+Translations live in `i18n.json`, keyed by entry id, then by `en`, `zh-Hant` or `zh-Hans`. Each value overrides `name`, `effects` and `prompt` for that language on scoutbot.fun/p/<id>; fields it omits fall back to the entry. Keep `skills.json` and `plugins.json` entries to their exact fields: the App rejects entries with extra keys.
+
+```json
+{ "my-board": { "en": { "name": "My board" } } }
+```
+
 ## Removal
 
 Open an issue to report a plugin that misbehaves. Reported versions can be removed from the directory.

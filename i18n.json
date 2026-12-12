@@ -1,0 +1,22 @@
+{
+  "fee-alerts": {
+    "en": {
+      "name": "Polymarket fee alerts",
+      "effects": [
+        "Ask you to create a Telegram bot and store its token on your Mac at ~/.config/fee-alerts/env",
+        "Write a Python script to ~/.local/share/fee-alerts that only reads Polymarket's public API",
+        "Schedule it to run every 20 minutes (macOS launchd)"
+      ],
+      "prompt": "Set up Polymarket fee alerts for me"
+    },
+    "zh-Hans": {
+      "name": "Polymarket 手续费提醒",
+      "effects": [
+        "请你建立一个 Telegram bot，并把它的 token 存在你电脑的 ~/.config/fee-alerts/env",
+        "在 ~/.local/share/fee-alerts 写入一个 Python 程序，只读 Polymarket 公开 API",
+        "设置每 20 分钟执行一次的定时任务（macOS launchd）"
+      ],
+      "prompt": "帮我设置 Polymarket 手续费提醒"
+    }
+  }
+}
