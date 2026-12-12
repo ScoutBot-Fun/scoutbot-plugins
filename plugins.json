@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "fee-alerts",
+    "name": "Polymarket 手續費提醒",
+    "author": "ScoutBot-Fun",
+    "repo": "ScoutBot-Fun/fee-alerts",
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "sha256": "6f1ec66e48cc4f8fcc6204bf86d69e6dae66e050312f626ad53e1b100ad68e42",
+    "minAppVersion": null,
+    "permissions": [
+      "openUrl:https://scoutbot.fun"
+    ]
+  }
+]
