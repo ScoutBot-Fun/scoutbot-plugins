@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fee-alerts",
+    "name": "Polymarket 手續費提醒",
+    "author": "ScoutBot-Fun",
+    "repo": "ScoutBot-Fun/fee-alerts",
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "sha256": "3482dc220dc3401abe70e6bee91a0015a3bee5821f0fb7f990e7719e8a2dd5b3",
+    "path": "skills/fee-alerts/SKILL.md",
+    "effects": [
+      "請你建立一個 Telegram bot，並把它的 token 存在你電腦的 ~/.config/fee-alerts/env",
+      "在 ~/.local/share/fee-alerts 寫入一支 Python 程式，只讀 Polymarket 公開 API",
+      "設定每 20 分鐘執行一次的排程（macOS launchd）"
+    ],
+    "prompt": "幫我設定 Polymarket 手續費提醒"
+  }
+]
